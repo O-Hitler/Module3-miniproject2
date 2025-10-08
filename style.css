@@ -1,0 +1,47 @@
+<style>
+        *{
+            margin: 1px;
+
+        }
+        body{
+            border-style: none;
+            background-color: lightgreen;
+            padding: 10px;
+            
+        }
+
+        header{ 
+            text-align: center;
+            margin-bottom: 2%;
+        }
+
+        p{
+            background-color: white;
+            padding: 5%;
+        }
+        .box{
+            width: 100%;
+            line-height: 2;   
+         }
+         .box1{
+            width: 100%;
+            line-height: 4;
+         }
+         select{
+            width: 100%;
+            padding: 6px;
+         }
+         button{
+            background-color: lightgreen;
+            width: 100%;
+            padding: 6px;
+            cursor: grab;
+         }
+         button:hover{
+            background-color: darkgreen;
+         }
+         footer{
+            text-align: center;
+            margin-top: 2%;
+         }
+</style>
